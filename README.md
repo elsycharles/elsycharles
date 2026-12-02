@@ -3,5 +3,5 @@
 </div>
 
 <div align="center">
-<sub>December 1, 2026</sub>
+<sub>December 2, 2026</sub>
 </div>
